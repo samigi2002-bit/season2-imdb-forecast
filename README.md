@@ -3,7 +3,7 @@
 Can a TV show's first season on IMDb predict how its second season will be rated?
 MIS 382N (Advanced Machine Learning) term project, UT Austin, Fall 2026.
 
-**Team:** Samira Gonzalez, Akanksha, Sherif, Sebastian, Jennifer
+**Team:** Akanksha Kaushik, Jennifer Zhang, Samira Gonzalez, Sebastian Trevino, Sherif Fahmy
 
 **Blog post:** https://medium.com/@samigi2002/is-season-2-worth-the-investment-f643380289da
 
