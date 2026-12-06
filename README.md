@@ -12,5 +12,8 @@ MIS 382N (Advanced Machine Learning) term project, UT Austin, Fall 2026.
 
 ## Data
 We used IMDb's free public datasets (not included here because of their size).
-Download them from https://datasets.imdbws.com and place the `.tsv.gz` files
-in the same folder as the notebook before running it.
+Download them from https://datasets.imdbws.com and unzip them: `title.basics`,
+`title.episode`, `title.ratings`, `title.crew`, `title.principals` and `name.basics`.
+
+The notebook runs in Google Colab and reads the `.tsv` files from Google Drive.
+Put them in `MyDrive/Project/Data`, or change `DATA_PATH` in the first code cell.
